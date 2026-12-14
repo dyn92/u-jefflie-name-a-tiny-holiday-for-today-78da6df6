@@ -1,14 +1,15 @@
 import os
 
-ENTRY = "Pocket-Sun Day: keep a clementine in your pocket till noon, peel it in one spiral, share the segments, trade tiny hopes for today."
+LINE = "First-Sip Day: at a window, raise your first drink to the light, toast someone you miss by name, and sip slowly before touching your phone."
 
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(ENTRY)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(LINE)
+    print(LINE)
 
 
 if __name__ == "__main__":
